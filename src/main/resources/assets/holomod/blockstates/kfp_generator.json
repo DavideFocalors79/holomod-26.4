@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,lit=false": { "model": "holomod:block/kfp_generator" },
+    "facing=east,lit=false": { "model": "holomod:block/kfp_generator", "y": 90 },
+    "facing=south,lit=false": { "model": "holomod:block/kfp_generator", "y": 180 },
+    "facing=west,lit=false": { "model": "holomod:block/kfp_generator", "y": 270 },
+    "facing=north,lit=true": { "model": "holomod:block/kfp_generator_active" },
+    "facing=east,lit=true": { "model": "holomod:block/kfp_generator_active", "y": 90 },
+    "facing=south,lit=true": { "model": "holomod:block/kfp_generator_active", "y": 180 },
+    "facing=west,lit=true": { "model": "holomod:block/kfp_generator_active", "y": 270 }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "holomod:block/kfp_generator_side",
+    "down": "holomod:block/kfp_generator_top",
+    "up": "holomod:block/kfp_generator_top",
+    "north": "holomod:block/kfp_generator_front_active",
+    "south": "holomod:block/kfp_generator_back",
+    "east": "holomod:block/kfp_generator_side",
+    "west": "holomod:block/kfp_generator_side"
+  }
+}

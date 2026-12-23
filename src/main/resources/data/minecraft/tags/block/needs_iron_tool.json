@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "holomod:holmium_ore",
+    "holomod:deepslate_holmium_ore",
+    "holomod:kfp_generator"
+  ]
+}

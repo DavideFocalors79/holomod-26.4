@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "holomod:block/kfp_generator"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "itemGroup.holomod": "Hololive Materials",
+  "block.holomod.holmium_ore": "Holmium Ore",
+  "block.holomod.deepslate_holmium_ore": "Deepslate Holmium Ore",
+  "item.holomod.raw_holmium": "Raw Holmium",
+  "item.holomod.holmium_ingot": "Holmium Ingot",
+  "item.holomod.nuosagi": "Nuosagi",
+  "block.holomod.kfp_generator": "KFP Generator",
+  "container.holomod.kfp_generator": "KFP Generator",
+
+  "holomod.configuration.title": "Holo Mod Configs",
+  "holomod.configuration.section.holomod.common.toml": "Holo Mod Configs",
+  "holomod.configuration.section.holomod.common.toml.title": "Holo Mod Configs",
+  "holomod.configuration.items": "Item List",
+  "holomod.configuration.logDirtBlock": "Log Dirt Block",
+  "holomod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "holomod.configuration.magicNumber": "Magic Number"
+}

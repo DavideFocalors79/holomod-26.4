@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "holmium_ingot",
+  "ingredient": "holomod:raw_holmium",
+  "result": {
+    "id": "holomod:holmium_ingot"
+  }
+}
